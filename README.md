@@ -1,3 +1,5 @@
+Final Presentation and Slides: https://drive.google.com/drive/folders/144EPupO7jNUE5Y2KqfwMSukarVDde6-P?usp=sharing
+
 # BD
 Repository for the source code of the project developed for the course "Big Data" 2024-2025, Instituto Superior Técnico.
 
